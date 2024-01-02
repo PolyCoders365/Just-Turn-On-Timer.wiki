@@ -7,3 +7,14 @@
 
 - 그 다음, 커스텀 바 편집을 통해서 인덱싱을 URL 참조를 통해 직접 정리한다.(Link를 통해 직접 만든 Wiki 페이지 URL을 걸어줘야함)
 
+### Github & Jira 연동
+- Github Clone으로 로컬에 연동
+
+- [Jira 개념](https://medium.com/dtevangelist/devops-jira%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%ED%98%91%EC%97%85-1%EB%B6%80-63c71489f21d)
+
+- Epic - Story/Task - SubTask 단위로 나눔
+
+- Jira Issue를 feature 브랜치 대행으로 트랙킹 가능 + Commit 메시지 & PR내의 연동 가능
+
+- 평소 Github 작업대로 진행하면서 Commit 메시지 & PR에서 Jira Issue 기반으로 작업을 진행하면 사전에 정한 Issue대로 트랙킹해서 코드를 볼 수 있게 작업 가능
+
