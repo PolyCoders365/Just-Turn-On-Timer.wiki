@@ -2,4 +2,6 @@
 
 - 양식은 아래 참고
 
+- https://blog.banksalad.com/tech/we-work-by-tech-spec/
+
 - https://docs.google.com/document/d/1nhozeUvJYKytE_b_9-YP4Fyw0wtykl9haCG4Wwjb9Ws/edit
