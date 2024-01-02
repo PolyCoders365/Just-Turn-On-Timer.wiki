@@ -14,7 +14,7 @@
 
 - Epic - Story/Task - SubTask 단위로 나눔
 
-- Jira Issue를 feature 브랜치 대행으로 트랙킹 가능 + Commit 메시지 & PR내의 연동 가능
+- Jira Issue를 feature 브랜치 대행으로 Jira Issue로 만들어서 작업, 트랙킹 가능 + Commit 메시지 & PR내의 연동 가능
 
 - 평소 Github 작업대로 진행하면서 Commit 메시지 & PR에서 Jira Issue 기반으로 작업을 진행하면 사전에 정한 Issue대로 트랙킹해서 코드를 볼 수 있게 작업 가능
 
