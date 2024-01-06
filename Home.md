@@ -157,3 +157,19 @@ Target SDK API 33 이상의 앱이 Android 12 이하 디바이스에 설치되�
 #### Android
 - 데이터 수정은 UI를 기반으로 한다.
 Recyclerview에서 수정한 값을 서버에 보낼때는 Adapter에 있는 값을 get으로 받아서 파라미터로 넘겨 UI에 적용되는 데이터와 서버에 올라가는 데이터의 동일성을 유지시킨다.
+
+
+### 기술스택 
+- Databinding
+- MVVM
+- Firebase
+> Cloude Storage or Realtime Database * -> 데이터 연동을 위해  
+>  Crashlystics   
+>  Remote Config  
+ 
+- Room: 로컬에 Folder, Docs 등 데이터 저장용
+- Navigation: Fragment 트랜잭션 처리, viewmodel과 함께 사용하여 데이터 공유 처리를 쉽게 하기 위해
+
+#### Unit test
+- DI: Hilt
+- Mockito
