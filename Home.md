@@ -46,14 +46,13 @@ Jira -> 작업 -> commit(Jira에 적은거 기반으로 메시지 수정) -> PR(
 - item_location : LocationRecyclerview에 들어갈 아이템 뷰
 ```
 ##### IDs
-(what)\_(where\)_(description)
+(what)_(description)
 what에 사용하는 UI 컴포넌트는 줄임말을 사용한다. 
 - what : tv(textview), btn(button), etc...
-- where : main, setting, etc..
 - description : result, name, etc...
 
 ```
-- tv_main_result : MainActivity의 결과값을 보여주는 textview
+- tv_result : MainActivity의 결과값을 보여주는 textview
 ```
 ##### Strings
 
